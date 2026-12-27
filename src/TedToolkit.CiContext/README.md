@@ -79,4 +79,4 @@ Provider properties use the sealed `CiVariableAttribute` directly, whose `Name` 
 
 ## License
 
-Licensed under LGPL-3.0.
+Licensed under MIT.
