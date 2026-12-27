@@ -2,7 +2,7 @@
 
 TedToolkit.CiContext is a family of .NET packages for typed, discoverable, live access to CI environment variables. It currently supports GitLab CI/CD and GitHub Actions while preserving each provider's own terminology and structure.
 
-[![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](COPYING.LESSER)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## What It Is For
 
@@ -121,4 +121,4 @@ The repository includes project-local Codex skills for synchronizing each provid
 
 ## License
 
-Licensed under [LGPL-3.0](COPYING.LESSER). See [COPYING](COPYING) and [COPYING.LESSER](COPYING.LESSER) for the full license text.
+Licensed under [MIT](LICENSE). See [LICENSE](LICENSE) for details.

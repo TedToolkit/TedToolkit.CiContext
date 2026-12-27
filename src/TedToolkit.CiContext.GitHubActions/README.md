@@ -69,4 +69,4 @@ The `read-typed-ci-environment` skill ships in `TedToolkit.CiContext`, which thi
 
 ## License
 
-Licensed under LGPL-3.0.
+Licensed under MIT.
