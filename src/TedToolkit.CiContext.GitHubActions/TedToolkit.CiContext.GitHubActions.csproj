@@ -10,6 +10,7 @@
   <PropertyGroup>
     <Title>TedToolkit.CiContext.GitHubActions</Title>
     <Description>Strongly typed access to GitHub Actions default environment variables.</Description>
+    <PackageTags>ci;cd;github-actions;environment;devops;tedtoolkit</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 
