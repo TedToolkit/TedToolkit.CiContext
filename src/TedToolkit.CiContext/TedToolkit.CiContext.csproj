@@ -10,6 +10,7 @@
   <PropertyGroup>
     <Title>TedToolkit.CiContext</Title>
     <Description>Provider-neutral primitives for strongly typed CI process environment contexts.</Description>
+    <PackageTags>ci;cd;environment;devops;dotnet</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 

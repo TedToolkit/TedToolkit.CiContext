@@ -10,6 +10,7 @@
   <PropertyGroup>
     <Title>TedToolkit.CiContext.GitLab</Title>
     <Description>Strongly typed access to GitLab predefined CI/CD environment variables.</Description>
+    <PackageTags>ci;cd;gitlab;gitlab-ci;environment;devops;tedtoolkit</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 
